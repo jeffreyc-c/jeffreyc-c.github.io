@@ -131,7 +131,8 @@ $susy: (
   math: fluid,
   output: float,
   gutter-position: after,
-  container: $large,
+  // Every @include container is capped at $x-large, so layouts fill mid-size windows instead of stopping at the theme default of $large (925px) until the window reaches $x-large.
+  container: $x-large,
   global-box-sizing: border-box,
   // debug: (
   //   image: show,
