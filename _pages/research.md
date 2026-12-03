@@ -35,12 +35,40 @@ My work takes up the challenge of theorizing borderlands as unique geopolitical 
 
 ## Working Papers
 
-<div style="margin-bottom:1.5em; margin-left:0.25em;">
-  “Gender and Public Demands for Border Security: Evidence from the United States” (with Summer Lindsey). <em>Under Review</em>.
+<div style="margin-bottom:1.5em;">
+
+  <details>
+    <summary style="cursor:pointer; list-style: disclosure-closed; display:list-item;">
+      <span style="margin-left:0.25em;">
+        “Gender and Public Demands for Border Security: Evidence from the United States” (with Summer Lindsey). <em>Under Review</em>.
+      </span>
+    </summary>
+    <p>
+      Concern about border control is a defining feature of contemporary politics. Citizens demand that their states carry out security in gendered, masculine ways at state borders. We propose that the gendered expectations that people place on their states have important implications for the high public support for border security observed across a range of contexts. We describe two competing ways that updating people's gendered beliefs about their states shift support for border security, and we test these hypotheses in three waves of an original survey experiment conducted in the United States. Contrary to prevailing wisdom that people will react against the notion of a feminine state with demands for more security, we find that people adopt feminized imagery and reduce their support for strong border security action. Our paper demonstrates that gendered conceptions about states drive high public demands for border security and that these gendered conceptualizations are malleable.
+    </p>
+  </details>
+
 </div>
 
-<div style="margin-bottom:1.5em; margin-left:0.25em;">
-  “The Effect of Border Walls on National Identification.”
+<div style="margin-bottom:1.5em;">
+
+  <details>
+    <summary style="cursor:pointer; list-style: disclosure-closed; display:list-item;">
+      <div style="display:flex; align-items:center; justify-content:space-between; width:100%;">
+        <span style="margin-left:0.25em;">
+          “The Effect of Border Walls on National Identification.”
+        </span>
+        <a href="/files/jcc_wallsidentity.pdf" download
+           style="background-color:#0366d6; color:white; padding:4px 8px; font-size:0.85em; border-radius:4px; text-decoration:none; margin-left:10px; white-space:nowrap;">
+           PDF
+        </a>
+      </div>
+    </summary>
+    <p>
+      People who live near international borders uniquely experience walls and other forms of hardening. The global phenomenon potentially reshapes local state-society relations. Walling may intensify national identification, but it also may spark a backlash from marginalized minority groups. I test these competing possibilities, and whether the effects attenuate over time, in the context of the United States with a difference-in-differences design leveraging decades of public opinion data and with qualitative fieldwork interviews. The primary results are that people exposed to hardening at the border with Mexico via the Secure Fence Act of 2006 expressed less love for the country and less positive feeling about the national flag. These changes are particularly pronounced among Hispanics, a minority group often targeted in U.S. border politics. The findings demonstrate that border hardening does not necessarily strengthen state control over society and, instead, weakens state-society relations with minority groups and entrenches social hierarchies.
+    </p>
+  </details>
+
 </div>
 
 ## Works in Progress
