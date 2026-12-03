@@ -20,7 +20,7 @@ author_profile: true
     var abstract = paper.querySelector('.abstract');
     abstract.hidden = !abstract.hidden;
     button.setAttribute('aria-expanded', !abstract.hidden);
-    // When opening, scroll just enough to show the whole abstract, but never so far that the paper's citation leaves the top of the window.
+    /* When opening, scroll just enough to show the whole abstract, but never so far that the paper's citation leaves the top of the window. */
     if (!abstract.hidden) {
       var overflow = abstract.getBoundingClientRect().bottom + 16 - window.innerHeight;
       var roomAbove = paper.getBoundingClientRect().top - 16;
