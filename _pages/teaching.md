@@ -8,7 +8,7 @@ author_profile: true
 
 <div style="margin-bottom:1.5em; margin-left:0.25em;">
   <div style="display:flex; justify-content:space-between;">
-    <strong>Immigration and Borders in American Politics</strong>
+    <strong>Immigration and Borders in American Politics (Mini Course)</strong>
     <span style="margin-left:10px; white-space:nowrap;">Fall 2026</span>
   </div>
   Department of Political Science
