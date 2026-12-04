@@ -54,7 +54,8 @@
   h2 {
     margin-top: 1.25em;
     padding-bottom: 0.5em;
-    border-bottom: 1px solid $border-color;
+    // A little darker than $border-color (90% white), so the underline under each section heading reads more clearly.
+    border-bottom: 1px solid mix(#fff, $gray, 75%);
   }
 
   p, li, dl {
