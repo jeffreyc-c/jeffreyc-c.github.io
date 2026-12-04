@@ -29,7 +29,7 @@ author_profile: true
   }
 </script>
 
-My work centers borderlands as unique geopolitical spaces and local populations as focal actors. Knowledge about the causes and effects of border hardening is abundant, but little is understood about its “on-the-ground” politics. Local communities uniquely experience phenomena like border walls and the opportunity to engage with neighboring societies. Given this position, my agenda examines the local politics of border hardening on multiple axes: (1) the conditions under which communities contest the phenomenon, (2) the impact on national identification, and (3) whether hardening drives broader state-building.
+My work centers borderlands as unique geopolitical spaces and local populations as focal actors. Knowledge about the causes and effects of border hardening is abundant, but little is understood about its “on-the-ground” politics. Local communities uniquely experience border governance and the opportunity to engage with neighboring societies. Given this position, my agenda examines the local politics of border hardening on multiple axes: (1) the conditions under which communities contest the phenomenon, (2) the impact on national identification, and (3) whether hardening drives broader state-building.
 
 ## Publications
 
