@@ -33,7 +33,7 @@ My work centers borderlands as unique geopolitical spaces and local populations 
 
 ## Publications
 
-<div class="paper" style="margin-bottom:1.5em;">
+<div class="paper" style="margin-bottom:1em;">
   <div style="margin-left:0.25em;">
     <strong>Jeffrey Coltman-Cormier.</strong> 2026. “The Local Politics of Border Hardening: Transnationality, Resistance, and Accommodation.” <em><a href="https://doi.org/10.1093/isq/sqag083">International Studies Quarterly</a></em> 70(4).
   </div>
@@ -48,7 +48,7 @@ My work centers borderlands as unique geopolitical spaces and local populations 
 
 ## Working Papers
 
-<div class="paper" style="margin-bottom:1.5em;">
+<div class="paper" style="margin-bottom:1em;">
   <div style="margin-left:0.25em;">
     “Gender and Public Demands for Border Security: Evidence from the United States” (with Summer Lindsey). <em>Under Review</em>.
   </div>
@@ -60,7 +60,7 @@ My work centers borderlands as unique geopolitical spaces and local populations 
   </p>
 </div>
 
-<div class="paper" style="margin-bottom:1.5em;">
+<div class="paper" style="margin-bottom:1em;">
   <div style="margin-left:0.25em;">
     “The Effect of Border Walls on National Identification.” <em>Submitted for Review</em>.
   </div>
@@ -75,14 +75,14 @@ My work centers borderlands as unique geopolitical spaces and local populations 
 
 ## Works in Progress
 
-<div style="margin-bottom:1.5em; margin-left:0.25em;">
+<div style="margin-bottom:0.4em; margin-left:0.25em;">
   “The Last Enclosure: Border Walls and State-Building.”
 </div>
 
-<div style="margin-bottom:1.5em; margin-left:0.25em;">
+<div style="margin-bottom:0.4em; margin-left:0.25em;">
   “Regulations, Passes, and Zones: How States Delimit Borderlands.”
 </div>
 
-<div style="margin-bottom:1.5em; margin-left:0.25em;">
+<div style="margin-bottom:0.4em; margin-left:0.25em;">
   “Bottom-up Bordering: The Influence of Local Communities on Policy.”
 </div>

@@ -114,7 +114,8 @@ $small                      : 600px !default;
 $medium                     : 768px !default;
 $medium-wide                : 900px !default;
 $large                      : 925px !default;
-$x-large                    : 1280px !default;
+// Maximum page width (and where the wide-window rules start): 1200px gives a text column of at most ~868px; the theme default was 1280px.
+$x-large                    : 1200px !default;
 
 /*
    Grid
