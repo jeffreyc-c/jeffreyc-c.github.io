@@ -5,18 +5,23 @@ author_profile: true
 ---
 
 <style>
-  .paper-buttons { display:flex; gap:6px; margin:0.4em 0 0 0.25em; }
+  .page__content h2 { border-bottom-width:2px; }
+  .pub { padding:0.75em 0 0.75em 0.25em; }
+  .pub + .pub { border-top:1px solid #e1e4e8; }
+  .pub-title { font-weight:bold; }
+  .pub-detail { font-style:italic; }
+  .paper-buttons { display:flex; gap:6px; margin:0.4em 0 0 0; }
   .paper-buttons a, .paper-buttons button { display:inline-flex; align-items:center; box-sizing:border-box; margin:0; -webkit-appearance:none; appearance:none; font-family:inherit; font-size:0.75em; line-height:1.4; padding:2px 8px; border:1px solid #0366d6; border-radius:4px; text-decoration:none; }
   .paper-buttons a { background-color:#0366d6; color:white; }
   .paper-buttons button { background-color:white; color:#0366d6; }
   .abstract-toggle::after { content:"▾"; display:inline-block; margin-left:4px; }
   .abstract-toggle[aria-expanded="true"]::after { transform:rotate(180deg); }
-  .page__content .abstract { margin:0.75em 0 0 0.25em; }
+  .page__content .abstract { margin:0.75em 0 0 0; }
 </style>
 
 <script>
   function toggleAbstract(button) {
-    var paper = button.closest('.paper');
+    var paper = button.closest('.pub');
     var abstract = paper.querySelector('.abstract');
     abstract.hidden = !abstract.hidden;
     button.setAttribute('aria-expanded', !abstract.hidden);
@@ -31,27 +36,28 @@ author_profile: true
 
 My work centers borderlands as unique geopolitical spaces and local populations as focal actors. Knowledge about the causes and effects of border hardening is abundant, but little is understood about its “on-the-ground” politics. Local communities uniquely experience border governance and the opportunity to engage with neighboring societies. Given this position, my agenda examines the local politics of border hardening on multiple axes: (1) when communities contest the phenomenon, (2) the impact on national identification, and (3) whether hardening drives broader state-building.
 
-## Publications
+## Peer-Reviewed Publications
 
-<div class="paper" style="margin-bottom:1em;">
-  <div style="margin-left:0.25em;">
-    <strong>Jeffrey Coltman-Cormier.</strong> 2026. “The Local Politics of Border Hardening: Transnationality, Resistance, and Accommodation.” <em><a href="https://doi.org/10.1093/isq/sqag083">International Studies Quarterly</a></em> 70(4).
-  </div>
+<div class="pub">
+  <div class="pub-title"><a href="https://doi.org/10.1093/isq/sqag083">The Local Politics of Border Hardening: Transnationality, Resistance, and Accommodation</a></div>
+  <div><em>International Studies Quarterly</em> 70(4), 2026</div>
   <div class="paper-buttons">
     <button type="button" class="abstract-toggle" aria-expanded="false" onclick="toggleAbstract(this)">Abstract</button>
     <a href="/files/jcc_localpolitics.pdf" download>PDF</a>
+    <a href="https://doi.org/10.1093/isq/sqag083">DOI</a>
+    <a href="/files/jcc_localpolitics_appendix.pdf" download>Appendix</a>
   </div>
   <p class="abstract" hidden>
       States are increasingly hardening borders. Scholars have uncovered various causes and effects of this phenomenon, but local reactions to it are less understood. This study takes up the challenge of theorizing borderlands as unique geopolitical spaces in order to explain why the communities therein sometimes resist hardening. Borderland communities that are highly transnational are more likely to have both the inclination and the capacity to mobilize against new restrictions. Yet, when a hardening strategy is designed in ways that meaningfully preserve interaction and exchange across borders, resistance is less likely. This theory is both tested and developed via a mixed-methods design leveraging the COVID-19 pandemic during which most states closed borders. Global quantitative analysis finds that an original geospatial measure of transnationality predicts local protest and riot events against closures. Interviews in two U.S. communities near the border with Mexico, which are highly transnational but did not demonstrate against the closure, show that the policy’s accommodation of key flows alleviated the negative impact. Such selective bordering, narrow in its targets, reduces discontent. The findings of this study highlight domestic conflict in international border politics, showing that local communities are focal actors that deserve more attention.
   </p>
 </div>
 
-## Working Papers
+## Submitted Manuscripts
 
-<div class="paper" style="margin-bottom:1em;">
-  <div style="margin-left:0.25em;">
-    “Gender and Public Demands for Border Security: Evidence from the United States” (with Summer Lindsey). <em>Under Review</em>.
-  </div>
+<div class="pub">
+  <div class="pub-title">Gender and Public Demands for Border Security: Evidence from the United States</div>
+  <div>with Summer Lindsey</div>
+  <div class="pub-detail">Revise &amp; resubmit, Security Studies</div>
   <div class="paper-buttons">
     <button type="button" class="abstract-toggle" aria-expanded="false" onclick="toggleAbstract(this)">Abstract</button>
   </div>
@@ -60,10 +66,8 @@ My work centers borderlands as unique geopolitical spaces and local populations 
   </p>
 </div>
 
-<div class="paper" style="margin-bottom:1em;">
-  <div style="margin-left:0.25em;">
-    “The Effect of Border Walls on National Identification.” <em>Submitted for Review</em>.
-  </div>
+<div class="pub">
+  <div class="pub-title">The Effect of Border Walls on National Identification</div>
   <div class="paper-buttons">
     <button type="button" class="abstract-toggle" aria-expanded="false" onclick="toggleAbstract(this)">Abstract</button>
     <a href="/files/jcc_wallsidentity.pdf" download>PDF</a>
@@ -75,14 +79,8 @@ My work centers borderlands as unique geopolitical spaces and local populations 
 
 ## Works in Progress
 
-<div style="margin-bottom:0.4em; margin-left:0.25em;">
-  “The Last Enclosure: Border Walls and State-Building.”
-</div>
+<div class="pub">The Last Enclosure: Border Walls and State-Building</div>
 
-<div style="margin-bottom:0.4em; margin-left:0.25em;">
-  “Regulations, Passes, and Zones: How States Delimit Borderlands.”
-</div>
+<div class="pub">Regulations, Passes, and Zones: How States Delimit Borderlands</div>
 
-<div style="margin-bottom:0.4em; margin-left:0.25em;">
-  “Bottom-up Bordering: The Influence of Local Communities on Policy.”
-</div>
+<div class="pub">Bottom-up Bordering: The Influence of Local Communities on Policy</div>
