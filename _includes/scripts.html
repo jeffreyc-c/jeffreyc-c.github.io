@@ -1,4 +1,14 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
 
+<script>
+  // Open every link that leads to another website in a new tab, so visitors keep their place on this site; links within the site, file downloads and email links are left alone.
+  document.querySelectorAll('a[href^="http"]').forEach(function (link) {
+    if (link.hostname !== window.location.hostname) {
+      link.target = '_blank';
+      link.relList.add('noopener');
+    }
+  });
+</script>
+
 {% include analytics.html %}
 {% include /comments-providers/scripts.html %}
