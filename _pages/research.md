@@ -39,7 +39,7 @@ My work centers borderlands as unique geopolitical spaces and local populations 
 ## Peer-Reviewed Publications
 
 <div class="pub">
-  <div class="pub-title"><a href="https://doi.org/10.1093/isq/sqag083">The Local Politics of Border Hardening: Transnationality, Resistance, and Accommodation</a></div>
+  <div class="pub-title">The Local Politics of Border Hardening: Transnationality, Resistance, and Accommodation</div>
   <div><em>International Studies Quarterly</em> 70(4), 2026</div>
   <div class="paper-buttons">
     <button type="button" class="abstract-toggle" aria-expanded="false" onclick="toggleAbstract(this)">Abstract</button>
